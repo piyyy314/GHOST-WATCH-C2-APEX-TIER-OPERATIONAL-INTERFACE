@@ -4,16 +4,6 @@ on:
   push:
     branches: [ main, master ]
   workflow_dispatch:
-    inputs:
-      deploy_target:
-        description: 'Deployment Environment Target'
-        required: true
-        default: 'production'
-        type: choice
-        options:
-          - production
-          - staging
-          - canary-dr
 
 # Prevent concurrent deployment runs on the same branch/ref
 concurrency:
@@ -31,10 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Source
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
 
       - name: Setup Node.js 20.x
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 20
           cache: 'npm'
@@ -53,17 +43,16 @@ jobs:
       NODE_ENV: production
       CI: true
       # Production Environment Variables
-      VITE_APP_URL: ${{ vars.VITE_APP_URL || secrets.APP_URL || 'https://ghost-watch-c2.internal' }}
+      VITE_APP_URL: ${{ vars.VITE_APP_URL || 'https://ghost-watch-c2.internal' }}
       VITE_PQC_ALGORITHM: 'ML-KEM-768'
       VITE_SIGNATURE_ALGORITHM: 'SLH-DSA-128f'
       VITE_HASH_CHAIN_PRIMITIVE: 'SHA3-512'
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || '' }}
     steps:
       - name: Checkout Source
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
 
       - name: Setup Node.js 20.x
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: 20
           cache: 'npm'
@@ -95,14 +84,14 @@ jobs:
           ls -lh dist/assets
 
       - name: Archive Production Bundle Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: ghost-watch-production-dist
           path: dist
           retention-days: 14
 
       - name: Upload Pages Artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: dist
 
@@ -116,4 +105,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
