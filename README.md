@@ -1,6 +1,23 @@
-# Ghost-Watch C2 Apex Tier Operational Interface
+# ⟐ GHOST-WATCH // APEX INTERFACE
 
-A React/Vite front-end demonstration of a cyber operations dashboard. The current repository is a **UI simulation**, not an operational command-and-control platform, cryptographic verification service, blockchain ledger, AI service, or radio/hardware integration.
+**TACTICAL VISUALIZATION · SYNTHETIC TELEMETRY · SECURITY-LAB SIMULATION**
+
+[![CI](https://github.com/piyyy314/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/actions/workflows/ci.yml)
+[![GitHub Pages](https://github.com/piyyy314/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/piyyy314/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/actions/workflows/deploy.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![Node.js 20 / 22](https://img.shields.io/badge/Node.js-20%20%7C%2022-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![Vite 6](https://img.shields.io/badge/Vite-6-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
+[![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Simulation only](https://img.shields.io/badge/telemetry-simulation--only-lightgrey.svg?style=for-the-badge)](#important-implementation-limitations)
+
+*A static React/Vite front-end for exploring defensive telemetry concepts, cyber-lab visualizations, and post-quantum security demonstrations.*
+
+**Scope boundary:** GitHub Pages serves a static frontend only. Hardware, RF, AI, ledger, and command-and-control scenarios are demonstrations unless separately connected to verified services and equipment. This is not an operational defense, command system, or weapons-control platform.
+
+[Open the GitHub Pages site](https://piyyy314.github.io/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/)
+
+---
 
 ## Clone the repository
 
@@ -12,7 +29,7 @@ npm install
 
 ## Run locally
 
-- Node.js 22+
+- Node.js 20 or later
 - npm
 
 ```bash
