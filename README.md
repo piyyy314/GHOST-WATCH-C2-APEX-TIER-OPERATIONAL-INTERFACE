@@ -15,8 +15,8 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-v4.1.14-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
   <img src="https://img.shields.io/badge/TypeScript-5.8.2-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/NIST%20FIPS%20203-ML--KEM--768-06b6d4?style=for-the-badge&logo=shield&logoColor=white" alt="NIST FIPS 203" />
-  <img src="https://img.shields.io/badge/313--BIND-Ledger%20Verified%20(0%20Gaps)-059669?style=for-the-badge&logo=blockchaindotcom&logoColor=white" alt="313-BIND Ledger" />
-  <img src="https://img.shields.io/badge/LoRa%20Mesh-915.0%20MHz%20OOB-f43f5e?style=for-the-badge&logo=sensortower&logoColor=white" alt="LoRa Mesh" />
+  <img src="https://img.shields.io/badge/313--BIND-Simulation_Only-f59e0b?style=for-the-badge" alt="313-BIND demo only" />
+  <img src="https://img.shields.io/badge/LoRa_915MHz-Simulation_Only-f59e0b?style=for-the-badge" alt="LoRa Mesh" />
 </p>
 
 ---
@@ -28,6 +28,19 @@
 Operating on post-quantum module-lattice primitives (NIST FIPS 203/204/205) and an out-of-band (OOB) 915.0 MHz LoRa hardware mesh, Ghost-Watch continuously generates high-entropy cryptographic decoys, feeds automated honeypots, seals threat receipts onto the immutable **313-BIND** blockchain ledger, and renders live ontological threat topologies via D3.js force-directed physics.
 
 ---
+
+## Implementation status — simulation only
+
+**This repository is currently a front-end demonstration, not an operational C2, PQC, hardware, or immutable-ledger implementation.** The current code does not establish the capabilities advertised by the earlier badges and architecture copy.
+
+Verified limitations in the current source:
+- `src/lib/temporal_binder.ts` creates SHA3-looking strings, SLH-DSA-looking signatures, and IPFS-looking CIDs with `Math.random()`. It does not calculate SHA3-512, perform an SLH-DSA signature, contact IPFS, or verify a cryptographic chain.
+- `verifyKeyIntegrity()` currently returns `verified: true` and a `PASS` proof trail unconditionally. This is a UI simulation and must not be used as cryptographic evidence.
+- `src/components/system_health.tsx` generates CPU/RAM/disk chart values using random numbers; these are not host measurements.
+- LoRa/915 MHz gateways and threat events are represented by mock/static UI data; no radio hardware integration was found.
+- The current source search found no `GoogleGenAI` or `generateContent` call. The `GEMINI_API_KEY` example is not proof that Gemini integration exists.
+
+Do not use generated receipts, signatures, CIDs, telemetry, or compliance labels for production security decisions, incident response, audit evidence, or certification claims. Real implementations require reviewed cryptographic libraries, key custody, hardware/service adapters, authenticated APIs, reproducible tests, and independent verification.
 
 ## 🏛️ Ghost-Watch C2 Architecture
 
