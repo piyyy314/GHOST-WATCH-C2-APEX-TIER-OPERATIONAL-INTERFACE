@@ -114,8 +114,8 @@ The platform follows a compartmentalized, fault-tolerant reactive architecture d
 
 ### 2. Clone Repository
 ```bash
-git clone https://github.com/shadow313/ghost-watch-c2.git
-cd ghost-watch-c2
+git clone https://github.com/piyyy314/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE.git
+cd GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE
 ```
 
 ### 3. Install Dependencies
