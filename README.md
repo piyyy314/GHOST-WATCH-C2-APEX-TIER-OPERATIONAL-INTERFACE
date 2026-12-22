@@ -1,23 +1,23 @@
-# Ghost-Watch C2 Terminal // Apex Tier Command & Control
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/shadow313/ghost-watch-c2/actions/workflows/deploy.yml">
-    <img src="https://img.shields.io/badge/Build%20Status-Passing-10b981?style=for-the-badge&logo=githubactions&logoColor=white" alt="Build Status" />
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License: MIT" />
-  </a>
-  <a href="package.json">
-    <img src="https://img.shields.io/badge/Version-2.1.0-blue.svg?style=for-the-badge&logo=semanticrelease&logoColor=white" alt="Version 2.1.0" />
-  </a>
-  <img src="https://img.shields.io/badge/React-19.0.1-61dafb?style=for-the-badge&logo=react&logoColor=black" alt="React 19" />
-  <img src="https://img.shields.io/badge/Vite-6.2.3-646cff?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 6" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v4.1.14-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
-  <img src="https://img.shields.io/badge/TypeScript-5.8.2-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/NIST%20FIPS%20203-ML--KEM--768-06b6d4?style=for-the-badge&logo=shield&logoColor=white" alt="NIST FIPS 203" />
-  <img src="https://img.shields.io/badge/313--BIND-Ledger%20Verified%20(0%20Gaps)-059669?style=for-the-badge&logo=blockchaindotcom&logoColor=white" alt="313-BIND Ledger" />
-  <img src="https://img.shields.io/badge/LoRa%20Mesh-915.0%20MHz%20OOB-f43f5e?style=for-the-badge&logo=sensortower&logoColor=white" alt="LoRa Mesh" />
-</p>
+# ◈ GHOST-WATCH // APEX INTERFACE
+
+**TACTICAL VISUALIZATION · TELEMETRY CONCEPTS · SECURITY LAB SIMULATIONS**
+
+[![CI](https://github.com/piyyy314/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/actions/workflows/ci.yml)
+[![Pages Deploy](https://github.com/piyyy314/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/piyyy314/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/actions/workflows/deploy.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![Version 2.1.0](https://img.shields.io/badge/version-2.1.0-2563eb.svg?style=for-the-badge)](package.json)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![Vite 6](https://img.shields.io/badge/Vite-6-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
+
+*A static web interface for exploring defensive telemetry concepts, cyber-lab visualizations, and post-quantum security demonstrations.*
+
+**Scope:** this GitHub Pages deployment is a static frontend. Hardware, RF, AI, ledger, and command-and-control scenarios are demonstrations unless separately connected to verified services and equipment. It is not an operational defense or weapons-control system.
+
+[Open the GitHub Pages site](https://piyyy314.github.io/GHOST-WATCH-C2-APEX-TIER-OPERATIONAL-INTERFACE/)
+
+</div>
 
 ---
 
