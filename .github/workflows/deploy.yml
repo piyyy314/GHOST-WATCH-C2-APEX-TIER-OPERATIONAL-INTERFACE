@@ -4,16 +4,6 @@ on:
   push:
     branches: [ main, master ]
   workflow_dispatch:
-    inputs:
-      deploy_target:
-        description: 'Deployment Environment Target'
-        required: true
-        default: 'production'
-        type: choice
-        options:
-          - production
-          - staging
-          - canary-dr
 
 # Prevent concurrent deployment runs on the same branch/ref
 concurrency:
@@ -57,7 +47,6 @@ jobs:
       VITE_PQC_ALGORITHM: 'ML-KEM-768'
       VITE_SIGNATURE_ALGORITHM: 'SLH-DSA-128f'
       VITE_HASH_CHAIN_PRIMITIVE: 'SHA3-512'
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || '' }}
     steps:
       - name: Checkout Source
         uses: actions/checkout@v4
